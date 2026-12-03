@@ -22,6 +22,8 @@ alias vi="nvim"
 alias python="python3"
 alias ..="cd .."
 alias open="open ./"
+alias ddd="/usr/local/bin/deploy"
+alias bbb="node z-jenkins.js"
 
 #git
 alias gs="git status"
